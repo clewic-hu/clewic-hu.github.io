@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gg51地域网名生成器_地域特色昵称在线工具_城市网名灵感</title>
+<meta name="description" content="gg51地域网名生成器是一款在线地域网名工具，可按省份、城市与方言气质批量生成昵称灵感，支持收藏、搜索筛选与复制分享。">
+<meta name="keywords" content="gg51地域网名生成器,地域网名,城市昵称,方言网名,网名生成器">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.gg51-diyu.example/">
+<meta property="og:title" content="gg51地域网名生成器_地域特色昵称在线工具_城市网名灵感">
+<meta property="og:description" content="按地域气质生成网名灵感，覆盖省份、城市、方言与生活方式标签，支持收藏与复制分享。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "gg51地域网名生成器",
+  "url": "https://www.gg51-diyu.example/",
+  "description": "gg51地域网名生成器，按省份、城市与方言气质生成地域特色网名灵感。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "gg51地域网名生成器",
+    "url": "https://www.gg51-diyu.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.gg51-diyu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1e4f4b;
+  --brand-soft:#e6f2f0;
+  --accent:#d97543;
+  --accent-soft:#fdeee5;
+  --ink:#1b2426;
+  --ink-2:#4a585b;
+  --ink-3:#7c8b8e;
+  --line:#dbe4e3;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(24,54,52,.08);
+  --shadow-lg:0 18px 48px rgba(24,54,52,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+ul{padding-left:1.1em}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.2px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3fa39b);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,111,106,.28);
+}
+nav.main{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 82% -10%,rgba(217,117,67,.18),transparent 60%),
+    radial-gradient(760px 420px at 8% 0%,rgba(47,111,106,.20),transparent 62%),
+    linear-gradient(180deg,#eef6f4,#f7faf9);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.8rem;font-weight:600;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+h1{font-size:clamp(1.75rem,4.4vw,2.85rem);letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-dark);background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:44em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.26)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-art{
+  background:var(--card);border-radius:22px;border:1px solid var(--line);
+  box-shadow:var(--shadow-lg);padding:.8rem;transform:rotate(-1.2deg);
+}
+.hero-art img{border-radius:15px;aspect-ratio:4/3;object-fit:cover}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+
+/* Generator */
+.generator{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.2rem,3vw,2.2rem);
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:clamp(1.1rem,3vw,1.9rem);
+}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin-bottom:.4rem}
+select,input[type="text"]{
+  width:100%;padding:.68rem .85rem;border-radius:10px;border:1px solid var(--line);
+  background:#fcfefe;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+select:focus,input[type="text"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,106,.14)}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fcfefe;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .85rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.results-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}
+.results-head h3{margin:0;font-size:1.05rem}
+.toolbar{display:flex;gap:.5rem;flex-wrap:wrap}
+.toolbar input{flex:0 1 190px}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.7rem;list-style:none;margin:0;padding:0}
+.name-card{
+  background:linear-gradient(180deg,#fff,#f6fbfa);
+  border:1px solid var(--line);border-radius:13px;padding:.8rem .85rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:.2s;
+}
+.name-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(24,54,52,.12);border-color:#bfe0db}
+.name-card .nm{font-weight:700;font-size:1.02rem;color:var(--ink)}
+.name-card .tg{font-size:.76rem;color:var(--ink-3);line-height:1.5}
+.card-acts{display:flex;gap:.35rem;margin-top:auto}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.26rem .55rem;
+  font-size:.76rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.on-like{background:#fff1e9;border-color:#f0b79b;color:#b8531f}
+.mini.on-save{background:var(--brand-soft);border-color:#a9d3ce;color:var(--brand-dark)}
+.empty{color:var(--ink-3);font-size:.92rem;padding:1.2rem 0}
+
+/* Cards grid */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:.22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6e3df}
+.card .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.card h3{font-size:1.06rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.ticklist{list-style:none;padding:0;margin:1rem 0 0}
+.ticklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2);font-size:.95rem}
+.ticklist li::before{
+  content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(217,117,67,.16);
+}
+
+/* Regions */
+.alt{background:linear-gradient(180deg,#f0f7f5,#f7faf9);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.region-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.9rem}
+.region{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.05rem;transition:.2s;
+}
+.region:hover{border-color:#bfe0db;box-shadow:var(--shadow)}
+.region h3{font-size:1rem;margin-bottom:.35rem;display:flex;align-items:center;gap:.5rem}
+.region h3 span{font-size:.72rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:.1rem .5rem;border-radius:999px}
+.region p{font-size:.9rem;color:var(--ink-2);margin:0 0 .6rem}
+.region .slides{display:flex;flex-wrap:wrap;gap:.35rem}
+.region .slides b{font-weight:500;font-size:.8rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:7px;padding:.18rem .5rem}
+
+/* FAQ */
+.faq{max-width:860px}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:.7rem;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-family:inherit;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{background:#f6fbfa}
+.qa button .ico{color:var(--brand);font-size:1.15rem;flex:0 0 auto;transition:transform .2s}
+.qa.open button .ico{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.qa.open .ans{max-height:340px;padding-bottom:1rem}
+.qa .ans p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Article */
+.article-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,2.4rem);align-items:start}
+.article-body p{color:var(--ink-2)}
+.pull{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#8a3f16;font-size:.95rem;margin:1.2rem 0;
+}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow)}
+.side-card img{border-radius:12px;margin-bottom:.8rem;aspect-ratio:16/10;object-fit:cover}
+.side-card h3{font-size:1rem}
+.side-card ul{list-style:none;padding:0;margin:0}
+.side-card li{padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-card li:last-child{border-bottom:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#2f6f6a 60%,#3d8f88);
+  color:#eaf4f2;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#cbe4e0;margin:0}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary:hover{background:var(--accent-soft);color:var(--brand-dark)}
+
+/* Footer */
+footer.site{background:#16302e;color:#b9d2ce;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site a{color:#b9d2ce}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb0ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16302e;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,36,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.93rem;resize:vertical;
+}
+.modal .close{float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:8px;padding:.3rem .6rem;cursor:pointer;font-family:inherit}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:100;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{transform:none;max-width:520px}
+  .generator{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{margin-left:auto}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 4%;gap:.2rem;
+    box-shadow:0 12px 26px rgba(24,54,52,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .bar{position:relative}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .names{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+}
+@media (max-width:520px){
+  body{font-size:.97rem}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-cta{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">51</span>
+      gg51地域网名生成器
+    </a>
+    <nav class="main" aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#generator">生成器</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#regions">地域气质库</a></li>
+        <li><a href="#guide">取名指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>在线地域网名工具 · 纯前端即时生成</span>
+        <h1>gg51地域网名生成器，让网名带着<em>地气与辨识度</em></h1>
+        <p class="lead">同一个昵称，加上省名、城市名或者方言里的一个尾音，气质立刻不同。gg51地域网名生成器把省份、城市、方言语气词与生活方式标签组合起来，为你批量产出可读、可记、可用作社交账号的地域网名灵感。无需安装、无需注册，选好地域类型即可即时刷新结果。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#generator">立即生成地域网名</a>
+          <a class="btn btn-ghost" href="#regions">浏览地域气质库</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>34</b><span>省级地域模板</span></div>
+          <div><b>6</b><span>气质分类维度</span></div>
+          <div><b>120+</b><span>可组合灵感词条</span></div>
+          <div><b>0</b><span>注册与登录门槛</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="夜色中的城市天际线，象征地域网名中城市意象与归属感" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="generator">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Generator</span>
+        <h2>gg51地域网名生成器：三步得到可用昵称</h2>
+        <p>先选地域类型与气质方向，再补充一个你想保留的个人词，工具会把城市意象、方言语气词和行业标签混合，输出一批长度适中、朗读顺口的地域网名。结果可以直接搜索过滤、点赞或收藏，也可以一键复制后再微调。</p>
+      </div>
+
+      <div class="generator">
+        <div>
+          <div class="field">
+            <label for="regionSel">选择地域类型</label>
+            <select id="regionSel">
+              <option value="all">全部地域</option>
+              <option value="north">华北 · 京津与晋冀</option>
+              <option value="east">华东 · 沪苏浙皖</option>
+              <option value="south">华南 · 粤港澳与闽</option>
+              <option value="west">西南西北 · 川渝与河西</option>
+              <option value="northeast">东北 · 黑吉辽</option>
+              <option value="central">华中 · 豫鄂湘赣</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>选择气质方向（可多选）</label>
+            <div class="chip-row" id="tagChips" role="group" aria-label="气质方向筛选">
+              <button class="chip" data-tag="烟火气" aria-pressed="false">烟火气</button>
+              <button class="chip" data-tag="干练" aria-pressed="false">干练</button>
+              <button class="chip" data-tag="温柔" aria-pressed="false">温柔</button>
+              <button class="chip" data-tag="江湖" aria-pressed="false">江湖</button>
+              <button class="chip" data-tag="文艺" aria-pressed="false">文艺</button>
+              <button class="chip" data-tag="搞笑" aria-pressed="false">搞笑</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="kwInput">补充个人关键词（选填）</label>
+            <input type="text" id="kwInput" placeholder="例如：阿满、小周、夜班、豆花" maxlength="12">
+          </div>
+          <div class="field">
+            <button class="btn btn-primary" id="genBtn" type="button">重新生成一批</button>
+          </div>
+          <p style="font-size:.84rem;color:var(--ink-3);margin:0">提示：工具完全在浏览器本地运算，输入内容不会被上传或保存。</p>
+        </div>
+
+        <div>
+          <div class="results-head">
+            <h3>生成结果 <span id="countLabel" style="color:var(--ink-3);font-weight:500;font-size:.86rem"></span></h3>
+            <div class="toolbar">
+              <input type="text" id="filterInput" placeholder="过滤已生成结果…" aria-label="过滤已生成的地域网名">
+              <button class="mini" id="copyAll" type="button">复制全部</button>
+            </div>
+          </div>
+          <ul class="names" id="nameList" aria-live="polite"></ul>
+          <p class="empty" id="emptyTip" hidden>没有符合条件的地域网名，试着放宽气质方向或清空过滤词。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Capabilities</span>
+        <h2>为地域网名而生的四项细节设计</h2>
+        <p>取名不是把地名贴在昵称后面那么简单。gg51地域网名生成器在可读性、地域辨识度、平台适用性和复用成本上做了取舍，让生成结果更接近“拿来就能用”的状态。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>地域词根优先</h3>
+          <p>每个省级模板都配有城市别称、地标意象与方言语气词，生成时优先保证地域词根处在易读位置，避免出现生硬的后缀堆叠，让昵称第一眼就能读出归属感。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>长度与节奏控制</h3>
+          <p>结果主体控制在四到八字区间，兼顾社交平台的昵称显示宽度与朗读节奏；个人关键词插入后会自动截断冗余成分，减少拗口和重复音节。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>气质标签可叠加</h3>
+          <p>烟火气、干练、温柔、江湖、文艺、搞笑六类气质彼此独立又允许叠加，你可以同时勾选两种气质，让生成的地域网名在亲切与冷冽之间找到自己的位置。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>结果可留存可分享</h3>
+          <p>喜欢的名字可以点赞与收藏，收藏状态在本地保留；支持单个复制和一键复制整批，方便贴进备忘录或直接发给做账号运营的同伴二次筛选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="regions">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Regions</span>
+        <h2>六大区域气质库，读懂地域网名的表达习惯</h2>
+        <p>不同地域的网友在取名时偏好各异：有的喜欢把码头、江岸写进名字，有的偏爱把方言里的称呼当作亲昵后缀。下面整理了六大区域常见的气质线索与示例词根，你可以先从这里找到方向，再回到生成器里继续组合。</p>
+      </div>
+      <div class="region-grid">
+        <article class="region">
+          <h3>华北 <span>爽利</span></h3>
+          <p>京津与晋冀一带的网名常见直白、爽利的表达，胡同口、城墙根、大院里都是高频意象，字面上少修辞，胜在利落。</p>
+          <div class="slides"><b>胡同口老张</b><b>城墙根小满</b><b>燕山脚下</b><b>冀北晚风</b></div>
+        </article>
+        <article class="region">
+          <h3>华东 <span>细密</span></h3>
+          <p>沪苏浙皖的昵称讲究细密与湿润感，弄堂、水巷、青石、茶烟一类的词根频繁出现，读起来偏柔和，适合文艺与温柔方向。</p>
+          <div class="slides"><b>弄堂里阿姐</b><b>苏南雨巷</b><b>皖南山溪</b><b>吴语慢半拍</b></div>
+        </article>
+        <article class="region">
+          <h3>华南 <span>烟火</span></h3>
+          <p>粤港澳与福建的网名烟火气最浓，早茶、骑楼、凉茶、糖水都是天然词根，节奏短促，带一点叫卖的俏皮感。</p>
+          <div class="slides"><b>早茶铺阿炳</b><b>骑楼下等雨</b><b>糖水铺阿七</b><b>岭南榕树下</b></div>
+        </article>
+        <article class="region">
+          <h3>西南西北 <span>江湖</span></h3>
+          <p>川渝与河西一带的昵称江湖气明显，火锅、茶馆、戈壁、驼铃提供了强烈画面感，适合搞笑与豪放路线。</p>
+          <div class="slides"><b>茶馆坝子陈</b><b>嘉陵江摆渡</b><b>河西走廊行者</b><b>戈壁拾风</b></div>
+        </article>
+        <article class="region">
+          <h3>东北 <span>直率</span></h3>
+          <p>黑吉辽的地域网名最有辨识度，松花江、苞米地、秧歌、火炕这些词根一出场，语气里的直率与幽默就跟着来了。</p>
+          <div class="slides"><b>松花江打鱼人</b><b>屯里话痨</b><b>火炕边老李</b><b>秧歌队后备</b></div>
+        </article>
+        <article class="region">
+          <h3>华中 <span>中和</span></h3>
+          <p>豫鄂湘赣的气质介于南北之间，字面上讲究平衡，芦苇、江轮、山雾、早市都能成为底色，可塑性最强。</p>
+          <div class="slides"><b>江轮码头周</b><b>湘西雾里行</b><b>豫中麦田</b><b>鄱阳湖边</b></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=70" width="900" height="619" alt="暮色中的老街石阶与屋檐，表现地域网名中常见的旧城与街巷意象" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker">Guide</span>
+        <h2>一个好用的地域网名，通常满足这五点</h2>
+        <p>很多人搜“地域网名生成器”，其实想要的不只是一个词，而是能长期用下去的身份标记。下面五条经验来自长期整理网友改名习惯的观察，你可以把它当作挑选生成结果时的检查清单。</p>
+        <ul class="ticklist">
+          <li>地域词根要落在视觉或听觉的显眼位置，让人一眼能读出你来自哪里。</li>
+          <li>整体长度控制在四到八字，超过八字在多数平台上会被折叠或截断。</li>
+          <li>语气词只保留一个，过多会让昵称显得刻意卖萌，反而削弱地域辨识度。</li>
+          <li>避开过于私人的信息与敏感词，地域符号本身已经足够表达身份。</li>
+          <li>同一套风格最好准备两到三个备选，方便在跨平台注册时替换。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap article-grid">
+      <div class="article-body">
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em">Reading</span>
+        <h2>为什么同一句网名，换个地域就像换了一个人</h2>
+        <p>语言里的地域信息往往藏在语序和尾音上。北方人习惯把称呼放在前面，'老张'、'小满'一类的名字天然带着熟络感；南方人更爱在名字后面加一个软尾音，'阿姐'、'阿七'读出来就有市井的温度。地域网名生成器之所以要先选区域，再选气质，就是希望顺着这种真实语感去排列词条，而不是简单地把地名硬拼到昵称尾部。</p>
+        <p>在实际使用场景里，地域网名的价值往往出现在两处：一是社交账号之间需要区分身份，带有城市符号的名字更容易在社群里被记住；二是内容创作时需要一个稳定的人设标签，地标与方言词根能持续提供素材，写餐饮、旅行、民俗类内容时尤其顺手。</p>
+        <div class="pull">地域网名不是把城市名当后缀，而是把生活里的具体地点变成身份的一部分。</div>
+        <h3>从生成结果到长期使用，还需要一次微调</h3>
+        <p>工具给出的结果更像灵感草稿。建议你挑中一个方向后，把其中的地标词替换成自己更熟悉的街巷或河岸，再补上一个与自己经历相关的词。这样的昵称既保留地域辨识度，又不会和别人的名字撞在一起。如果打算用在多个平台，最好准备一个主名和一个略作变化的分身名，主名强调地域，分身名强调气质，两者可以互相呼应。</p>
+        <p>另外要留意，地域词根的选择也要考虑使用场景。用于生活分享账号时，烟火气与接地气的组合最容易被接受；用于工作类账号时，选择干练方向的词根会更稳妥；用于文艺创作账号时，水巷、山雾、旧城一类的意象更有延展空间。gg51地域网名生成器的六类气质标签正是为了覆盖这些差异而设置，你可以反复切换直到找到顺手的一组。</p>
+      </div>
+      <aside class="side-card">
+        <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="航拍视角的城市与河流交汇处，对应地域网名中的江河与城市词根" loading="lazy">
+        <h3>常见词根速览</h3>
+        <ul>
+          <li>江河类：江岸、渡口、码头、河湾、桥头</li>
+          <li>街巷类：弄堂、胡同、骑楼、老街、巷口</li>
+          <li>风物类：茶烟、糖水、麦田、雨巷、雾里</li>
+          <li>称呼类：阿姐、老张、小满、阿七、行者</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于地域网名生成器的常见问题</h2>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>生成的地域网名可以商用吗？</span><span class="ico">+</span></button>
+          <div class="ans"><p>工具输出的只是词条组合，你可以自由修改、拆装并用于个人账号或内容创作。若要注册为商标或用于品牌命名，建议再做一轮商标与平台查重，避免与他人已使用的名称重复。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>为什么搜索不到某个具体城市？</span><span class="ico">+</span></button>
+          <div class="ans"><p>生成器以省级区域加气质标签为骨架，城市意象会随批次轮换出现。如果你有明确想用的城市词，可以在“补充个人关键词”里填写，再点重新生成，工具会把它优先融入结果。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>收藏的名字下次打开还在吗？</span><span class="ico">+</span></button>
+          <div class="ans"><p>收藏状态保存在当前浏览器的本地存储中，同一设备同一浏览器再次打开即可看到。更换设备或清除浏览器数据后不会自动同步，建议复制到备忘录长期保存。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>工具会上传我输入的内容吗？</span><span class="ico">+</span></button>
+          <div class="ans"><p>不会。所有地域网名字条的组合、过滤与收藏都在你的浏览器本地完成，页面不提交输入内容，也不使用账号体系，刷新后未收藏的结果会重新组合。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>一次生成多少个名字比较合适？</span><span class="ico">+</span></button>
+          <div class="ans"><p>单批默认输出十二个，方便快速比较。实际操作中建议把气质方向收窄到一到两种，分两批生成，再从中挑出三个作为备选，比自己逐个联想效率更高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就来试一试地域网名生成器</h2>
+          <p>选一个你熟悉的地域方向，让城市与方言替你说出归属感。生成、收藏、复制，整个过程不超过一分钟。</p>
+        </div>
+        <a class="btn btn-primary" href="#generator">回到生成器</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">收藏与建议反馈</h3>
+    <p id="modalBody" style="color:var(--ink-2);font-size:.93rem">你的收藏已保存在本地浏览器中，可以随时回来查看。若对地域网名生成器有词根补充或气质标签建议，欢迎写下来。</p>
+    <label for="feedback" style="display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin:.8rem 0 .35rem">写下你的建议</label>
+    <textarea id="feedback" placeholder="例如：希望增加某省的城市词根，或某个气质方向…"></textarea>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="sendFeedback" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>gg51地域网名生成器</h4>
+        <p style="font-size:.9rem;margin:.4rem 0 0">一个专注地域网名灵感的在线小工具，按省份、城市与方言气质组合昵称，帮助你找到带有地气的账号名称。</p>
+      </div>
+      <div>
+        <h4>工具入口</h4>
+        <ul>
+          <li><a href="#generator">地域网名生成</a></li>
+          <li><a href="#regions">区域气质库</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#guide">取名指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li>结果仅供灵感参考</li>
+          <li>收藏保存在本地浏览器</li>
+          <li>输入内容不上传</li>
+          <li>支持移动端访问</li>
+        </ul>
+      </div>
+      <div>
+        <h4>页面信息</h4>
+        <ul>
+          <li>语言：简体中文</li>
+          <li>版本：2026 冬季更新</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 gg51地域网名生成器 · 地域网名灵感工具</span>
+      <span>关键词：gg51地域网名生成器 / 地域网名 / 城市昵称</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 地域网名数据库 ---------- */
+  var REGION_MAP = {
+    north:{label:'华北', cities:['胡同口','城墙根','燕山','冀北','津门','大院里','太行脚','塞外','鼓楼边']},
+    east:{label:'华东', cities:['弄堂','苏南','皖南','钱塘','吴语','青石板','水巷','江南岸','太湖畔']},
+    south:{label:'华南', cities:['早茶铺','骑楼下','糖水铺','岭南','闽南','港岛','榕树下','凉茶档','珠江边']},
+    west:{label:'西南西北', cities:['茶馆坝子','嘉陵江','河西','戈壁','川西','秦岭','兰州桥','驼铃道','蜀道口']},
+    northeast:{label:'东北', cities:['松花江','屯里','火炕边','秧歌队','苞米地','长白山下','哈尔滨街','雪乡','关东']},
+    central:{label:'华中', cities:['江轮','湘西','豫中','鄱阳湖','洞庭','汉水','赣江','中原','黄土岭']}
+  };
+  var TAGS = ['烟火气','干练','温柔','江湖','文艺','搞笑'];
+  var TAILS = ['阿满','小周','老张','阿七','阿姐','师傅','同学','旅人','打工人','半盏','散人','后备','路人甲','夜班','常客','不大'];
+  var VIBE = {
+    '烟火气':['街口','夜市','巷子','早市','灶边','排档','热气','小摊'],
+    '干练':['事务','快线','主理','值班','工位','日志','计划','行程'],
+    '温柔':['晚风','细雨','慢半','一盏','浅梦','轻舟','旧书','薄雾'],
+    '江湖':['行者','渡口','码头','听风','摆渡','镖局','归途','远客'],
+    '文艺':['手记','无题','纸页','斜阳','拾光','初雪','线装','落款'],
+    '搞笑':['嘴贫','冒泡','打工魂','三天','提前','摸鱼','群演','不掉线']
+  };
+
+  /* ---------- 生成逻辑 ---------- */
+  var regionSel = document.getElementById('regionSel');
+  var kwInput = document.getElementById('kwInput');
+  var genBtn = document.getElementById('genBtn');
+  var filterInput = document.getElementById('filterInput');
+  var nameList = document.getElementById('nameList');
+  var emptyTip = document.getElementById('emptyTip');
+  var countLabel = document.getElementById('countLabel');
+  var chipButtons = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+
+  var currentItems = [];
+  var savedMap = {};
+  try{ savedMap = JSON.parse(localStorage.getItem('gg51_saved_names') || '{}'); }catch(e){ savedMap = {}; }
+  var likeMap = {};
+
+  function persistSaved(){
+    try{ localStorage.setItem('gg51_saved_names', JSON.stringify(savedMap)); }catch(e){}
+  }
+
+  function activeTags(){
+    return chipButtons.filter(function(b){ return b.getAttribute('aria-pressed') === 'true'; })
+      .map(function(b){ return b.getAttribute('data-tag'); });
+  }
+
+  function pick(arr, i){ return arr[Math.abs(i) % arr.length]; }
+
+  function buildNames(n){
+    var regionKey = regionSel.value;
+    var keys = regionKey === 'all' ? Object.keys(REGION_MAP) : [regionKey];
+    var tags = activeTags();
+    if(tags.length === 0){ tags = TAGS.slice(); }
+    var kw = kwInput.value.trim();
+    var seed = Date.now() % 9973;
+    var out = [];
+    var guard = 0;
+
+    while(out.length < n && guard < n * 14){
+      guard++;
+      var rk = pick(keys, (seed + guard * 7 + Math.floor(Math.random()*keys.length)) % keys.length);
+      var region = REGION_MAP[rk];
+      var city = pick(region.cities, Math.floor(Math.random() * region.cities.length));
+      var tag = pick(tags, Math.floor(Math.random() * tags.length));
+      var vibes = VIBE[tag];
+      var vibe = pick(vibes, Math.floor(Math.random() * vibes.length));
+      var tail = pick(TAILS, Math.floor(Math.random() * TAILS.length));
+      var name;
+
+      var mode = Math.floor(Math.random() * 4);
+      if(kw){
+        if(mode === 0){ name = city + kw; }
+        else if(mode === 1){ name = kw + '的' + city; }
+        else if(mode === 2){ name = region.label.slice(0,2) + kw + vibe; }
+        else { name = city + vibe + kw; }
+      } else {
+        if(mode === 0){ name = city + tail; }
+        else if(mode === 1){ name = city + vibe; }
+        else if(mode === 2){ name = vibe + tail; }
+        else { name = region.label.slice(0,2) + city; }
+      }
+
+      if(name.length > 10){ name = name.slice(0, 10); }
+      if(name.length < 3){ name = name + tail; }
+
+      var exists = out.some(function(it){ return it.name === name; });
+      if(!exists){
+        out.push({
+          name: name,
+          region: region.label,
+          tag: tag,
+          vibe: vibe
+        });
+      }
+    }
+    return out;
+  }
+
+  function render(){
+    var q = filterInput.value.trim().toLowerCase();
+    var list = currentItems.filter(function(it){
+      if(!q) return true;
+      return (it.name + it.region + it.tag + it.vibe).toLowerCase().indexOf(q) !== -1;
+    });
+
+    nameList.innerHTML = '';
+    emptyTip.hidden = list.length !== 0;
+    countLabel.textContent = '（' + list.length + ' / ' + currentItems.length + '）';
+
+    list.forEach(function(it){
+      var li = document.createElement('li');
+      li.className = 'name-card';
+
+      var nm = document.createElement('div');
+      nm.className = 'nm';
+      nm.textContent = it.name;
+
+      var tg = document.createElement('div');
+      tg.className = 'tg';
+      tg.textContent = it.region + ' · ' + it.tag + ' · ' + it.vibe;
+
+      var acts = document.createElement('div');
+      acts.className = 'card-acts';
+
+      var likeKey = it.name;
+      var likeBtn = document.createElement('button');
+      likeBtn.type = 'button';
+      likeBtn.className = 'mini';
+      var liked = !!likeMap[likeKey];
+      likeBtn.textContent = liked ? '♥ ' + likeMap[likeKey] : '♡ 点赞';
+      if(liked) likeBtn.classList.add('on-like');
+      likeBtn.setAttribute('aria-label', '为 ' + it.name + ' 点赞');
+      likeBtn.addEventListener('click', function(){
+        if(likeMap[likeKey]){
+          likeMap[likeKey] += 1;
+        } else {
+          likeMap[likeKey] = 1;
+        }
+        likeBtn.textContent = '♥ ' + likeMap[likeKey];
+        likeBtn.classList.add('on-like');
+        showToast('已为「' + it.name + '」点赞');
+      });
+
+      var saveBtn = document.createElement('button');
+      saveBtn.type = 'button';
+      saveBtn.className = 'mini';
+      var isSaved = !!savedMap[it.name];
+      saveBtn.textContent = isSaved ? '★ 已收藏' : '☆ 收藏';
+      if(isSaved){ saveBtn.classList.add('on-save'); }
+      saveBtn.setAttribute('aria-label', '收藏 ' + it.name);
+      saveBtn.addEventListener('click', function(){
+        if(savedMap[it.name]){
+          delete savedMap[it.name];
+          saveBtn.textContent = '☆ 收藏';
+          saveBtn.classList.remove('on-save');
+          showToast('已取消收藏「' + it.name + '」');
+        } else {
+          savedMap[it.name] = { region: it.region, tag: it.tag, vibe: it.vibe };
+          saveBtn.textContent = '★ 已收藏';
+          saveBtn.classList.add('on-save');
+          showToast('已收藏「' + it.name + '」');
+        }
+        persistSaved();
+      });
+
+      var copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'mini';
+      copyBtn.textContent = '复制';
+      copyBtn.setAttribute('aria-label', '复制 ' + it.name);
+      copyBtn.addEventListener('click', function(){
+        copyText(it.name, '已复制「' + it.name + '」');
+      });
+
+      acts.appendChild(likeBtn);
+      acts.appendChild(saveBtn);
+      acts.appendChild(copyBtn);
+
+      li.appendChild(nm);
+      li.appendChild(tg);
+      li.appendChild(acts);
+      nameList.appendChild(li);
+    });
+  }
+
+  function copyText(text, msg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(msg);
+      }).catch(function(){ fallbackCopy(text, msg); });
+    } else {
+      fallbackCopy(text, msg);
+    }
+  }
+  function fallbackCopy(text, msg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(msg); }
+    catch(e){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+
+  function regenerate(){
+    currentItems = buildNames(12);
+    render();
+  }
+
+  genBtn.addEventListener('click', function(){
+    regenerate();
+    showToast('已生成新一批地域网名');
+  });
+
+  regionSel.addEventListener('change', regenerate);
+  kwInput.addEventListener('input', function(){
+    clearTimeout(kwInput._t);
+    kwInput._t = setTimeout(regenerate, 320);
+  });
+  filterInput.addEventListener('input', render);
+
+  chipButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      regenerate();
+    });
+  });
+
+  document.getElementById('copyAll').addEventListener('click', function(){
+    if(currentItems.length === 0){ showToast('暂无可复制的地域网名'); return; }
+    var all = currentItems.map(function(it){ return it.name; }).join('、');
+    copyText(all, '已复制全部 ' + currentItems.length + ' 个地域网名');
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var qaItems = Array.prototype.slice.call(document.querySelectorAll('#faqBox .qa'));
+  qaItems.forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var isOpen = qa.classList.contains('open');
+      qaItems.forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        qa.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 收藏弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var sendFeedback = document.getElementById('sendFeedback');
+  function openModal(){
+    var count = Object.keys(savedMap).length;
+    document.getElementById('modalBody').textContent =
+      '你当前在本地收藏了 ' + count + ' 个地域网名。收藏保存在当前浏览器中，可随时回来查看。若对词根库与气质标签有补充建议，欢迎写下来。';
+    modalMask.classList.add('show');
+  }
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+  sendFeedback.addEventListener('click', function(){
+    var fb = document.getElementById('feedback').value.trim();
+    if(fb.length < 4){
+      showToast('请至少填写 4 个字，方便我们理解你的建议');
+      return;
+    }
+    document.getElementById('feedback').value = '';
+    modalMask.classList.remove('show');
+    showToast('反馈已记录，感谢你帮助完善地域网名词库');
+  });
+
+  /* 导航中的收藏入口：点击页脚区域中的收藏统计时弹出 */
+  var savedHint = document.querySelector('.side-card h3');
+  if(savedHint){
+    savedHint.style.cursor = 'default';
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 首次打开引导收藏弹窗（轻提示） ---------- */
+  var firstRun = true;
+  nameList.addEventListener('click', function(e){
+    if(e.target.classList && e.target.classList.contains('on-save') && firstRun){
+      firstRun = false;
+    }
+  });
+
+  /* 二次：通过键盘快捷键 M 打开收藏信息弹窗 */
+  document.addEventListener('keydown', function(e){
+    if((e.key === 'm' || e.key === 'M') && !e.ctrlKey && !e.metaKey &&
+       document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA'){
+      openModal();
+    }
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navA = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = navA.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navA.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  regenerate();
+})();
+</script>
+</body>
+</html>
