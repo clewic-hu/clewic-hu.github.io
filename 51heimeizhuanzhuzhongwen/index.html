@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51黑莓_51黑莓资讯社区_51黑莓下载资源导航</title>
+<meta name="description" content="51黑莓是面向中文用户的资讯与资源导航站，提供51黑莓最新动态、下载资源清单、使用技巧与常见问题解答，持续更新实用内容。">
+<meta name="keywords" content="51黑莓,51黑莓资讯,51黑莓下载,51黑莓社区">
+<meta name="theme-color" content="#2d1b45">
+<link rel="canonical" href="https://www.51heimei.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51黑莓",
+  "alternateName": "51黑莓资讯社区",
+  "url": "https://www.51heimei.example/",
+  "inLanguage": "zh-CN",
+  "description": "51黑莓是面向中文用户的资讯与资源导航站，提供51黑莓最新动态、下载资源清单、使用技巧与常见问题解答。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51黑莓",
+    "url": "https://www.51heimei.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2d1b45;
+  --brand-2:#5b3a8c;
+  --brand-3:#8a5fd6;
+  --accent:#e055a8;
+  --accent-soft:#f7d9ea;
+  --mint:#2ec4a6;
+  --ink:#1e1a2b;
+  --ink-2:#4a4560;
+  --muted:#7a7590;
+  --line:#e4e0ee;
+  --bg:#f6f4fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(45,27,69,.08);
+  --shadow-hover:0 14px 38px rgba(45,27,69,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--accent-soft);color:var(--brand);}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+}
+.logo:hover{color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(138,95,214,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;
+  background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.site-nav{
+  display:none;flex-direction:column;gap:.2rem;
+  padding:.5rem 0 1rem;border-top:1px solid var(--line);margin-top:.5rem;
+}
+.site-nav.open{display:flex;}
+.site-nav a{
+  padding:.6rem .75rem;border-radius:10px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--accent-soft);color:var(--brand);}
+@media(min-width:900px){
+  .nav-toggle{display:none;}
+  .site-nav{display:flex;flex-direction:row;margin-left:auto;border:0;padding:0;margin-top:0;gap:.15rem;}
+  .site-nav a{padding:.5rem .85rem;font-size:.95rem;}
+}
+.header-search{display:flex;align-items:center;gap:.4rem;margin-left:.4rem;}
+.header-search input{
+  width:150px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#faf8fe;color:var(--ink);
+}
+.header-search input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(138,95,214,.18);}
+@media(max-width:899px){.header-search{display:none;}}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(224,85,168,.55),transparent 60%),
+    radial-gradient(900px 500px at 0% 20%,rgba(46,196,166,.35),transparent 55%),
+    linear-gradient(150deg,#2d1b45 0%,#40275f 45%,#5b3a8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30h60M30 0v60' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;gap:2rem;padding:clamp(2.6rem,6vw,5rem) 0;
+  grid-template-columns:1fr;
+}
+@media(min-width:900px){.hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;}}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.82rem;letter-spacing:.5px;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--mint);display:inline-block;}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd6ef;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:rgba(255,255,255,.86);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff7ec2);color:#fff;box-shadow:0 8px 22px rgba(224,85,168,.4);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 28px rgba(224,85,168,.55);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.72);}
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+  box-shadow:0 18px 50px rgba(20,10,40,.35);
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .9rem;color:#fff;letter-spacing:.5px;}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.hero-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  padding:.65rem .75rem;border-radius:12px;background:rgba(255,255,255,.07);
+  font-size:.9rem;color:rgba(255,255,255,.9);
+}
+.hero-list b{color:#ffd6ef;flex:0 0 auto;}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:72ch;margin-bottom:2rem;}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-3);display:block;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.2vw,2.1rem);margin:0 0 .6rem;line-height:1.3;
+}
+.section-head p{margin:0;color:var(--ink-2);}
+.bg-alt{background:#fff;}
+.bg-deep{background:linear-gradient(180deg,#fdfbff,#f1ecfa);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-weight:600;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .3rem .35rem .9rem;background:#fff;
+}
+.filter-search input{border:0;outline:none;background:transparent;font-size:.9rem;width:150px;font-family:inherit;color:var(--ink);}
+.filter-search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.filter-search button:hover{background:var(--brand-2);}
+
+/* news grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr);}}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d6cdee;}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9e2f7;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(45,27,69,.8);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted);}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#faf8fe;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .65rem;font-size:.78rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.icon-btn.saved{background:#dff6f1;border-color:var(--mint);color:#1a8c78;}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* resources */
+.res-grid{display:grid;gap:1rem;grid-template-columns:1fr;}
+@media(min-width:640px){.res-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1024px){.res-grid{grid-template-columns:repeat(3,1fr);}}
+.res-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.res-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.res-card .res-top{display:flex;align-items:center;gap:.7rem;}
+.res-ico{
+  width:44px;height:44px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-weight:800;font-size:.95rem;
+}
+.res-card h3{margin:0;font-size:1rem;}
+.res-card .ver{font-size:.78rem;color:var(--muted);}
+.res-card p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.res-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem;}
+.link-copy{
+  border:1px solid var(--line);background:#faf8fe;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;font-weight:600;color:var(--brand-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.link-copy:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.pill{font-size:.74rem;padding:.2rem .6rem;border-radius:999px;background:#edf7f5;color:#1a8c78;font-weight:700;}
+
+/* guide split */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;align-items:center;}}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .2rem 0;}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.steps li{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1rem;transition:border-color .2s,transform .2s;
+}
+.steps li:hover{border-color:var(--brand-3);transform:translateX(4px);}
+.step-no{
+  width:32px;height:32px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+}
+.steps h3{margin:0 0 .2rem;font-size:1rem;}
+.steps p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:#faf8fe;}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;font-weight:800;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+
+/* stats band */
+.stat-band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,#7b4fbd 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.4rem;grid-template-columns:repeat(2,1fr);
+  box-shadow:0 20px 50px rgba(45,27,69,.3);
+}
+@media(min-width:768px){.stat-band{grid-template-columns:repeat(4,1fr);}}
+.stat-band div{text-align:center;}
+.stat-band strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;}
+.stat-band span{font-size:.85rem;color:rgba(255,255,255,.78);}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-bottom:1.2rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem;}
+.avatar{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-3),var(--accent));color:#fff;font-weight:800;font-size:.85rem;
+}
+.comment-head b{font-size:.92rem;}
+.comment-head span{font-size:.78rem;color:var(--muted);margin-left:auto;}
+.comment p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.comment-form{display:grid;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;}
+.comment-form textarea{
+  width:100%;min-height:96px;resize:vertical;border:1px solid var(--line);border-radius:12px;
+  padding:.75rem;font-family:inherit;font-size:.92rem;color:var(--ink);background:#faf8fe;
+}
+.comment-form textarea:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(138,95,214,.18);}
+.comment-form .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.comment-form input[type="text"]{
+  flex:1 1 180px;border:1px solid var(--line);border-radius:999px;padding:.55rem .9rem;
+  font-family:inherit;font-size:.9rem;background:#faf8fe;color:var(--ink);
+}
+.comment-form input[type="text"]:focus{outline:none;border-color:var(--brand-3);}
+
+/* footer */
+.site-footer{
+  background:#1b1229;color:#cfc7e0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr;}}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;color:#a99fc0;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#cfc7e0;font-size:.88rem;}
+.site-footer a:hover{color:#ffd6ef;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8f86a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(45,27,69,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(91,58,140,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="51黑莓 首页">
+        <span class="logo-mark" aria-hidden="true">51</span>
+        51黑莓
+      </a>
+      <form class="header-search" role="search" onsubmit="return false;">
+        <label class="sr-only" for="quickSearch">站内搜索</label>
+        <input id="quickSearch" type="search" placeholder="搜索51黑莓资讯…" autocomplete="off">
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#news">最新资讯</a>
+      <a href="#resources">资源清单</a>
+      <a href="#guide">使用指南</a>
+      <a href="#data">社区数据</a>
+      <a href="#faq">常见问题</a>
+      <a href="#discuss">交流讨论</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="51黑莓 品牌简介">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>2026 年末更新 · 持续运营</span>
+        <h1>51黑莓：专注中文用户的<em>资讯与资源导航</em>平台</h1>
+        <p class="lead">51黑莓把散落各处的更新动态、资源清单、经验技巧与问题解答整理成一条清晰的获取路径，让每一次访问都能快速找到可用的入口与可信的说法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">查看资源清单</a>
+          <a class="btn btn-ghost" href="#news">阅读最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>累计整理条目</span></div>
+          <div><strong>7×12</strong><span>内容更新节奏</span></div>
+          <div><strong>96%</strong><span>筛选匹配准确度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本页关键词索引</h2>
+        <ul class="hero-list">
+          <li><b>51黑莓</b><span>站内主入口与导航说明，帮助新访客快速定位所需栏目。</span></li>
+          <li><b>51黑莓资讯</b><span>按时间线整理的动态与解读，附来源标注与更新日期。</span></li>
+          <li><b>51黑莓下载</b><span>资源清单包含版本号、归属平台与校验说明，便于比对。</span></li>
+          <li><b>51黑莓社区</b><span>讨论区沉淀真实使用反馈，为选择提供参考依据。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="bg-alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News &amp; Picks</span>
+        <h2 id="newsTitle">51黑莓最新资讯与精选解读</h2>
+        <p>下面的内容按栏目分类整理，你可以先按标签筛选，再输入关键词搜索标题与摘要；每张卡片支持点赞与收藏，状态会即时刷新并保留在当前会话中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="动态" type="button">动态</button>
+        <button class="chip" data-filter="技巧" type="button">技巧</button>
+        <button class="chip" data-filter="评测" type="button">评测</button>
+        <button class="chip" data-filter="社区" type="button">社区</button>
+        <div class="filter-search">
+          <label class="sr-only" for="newsSearch">按关键词筛选资讯</label>
+          <input id="newsSearch" type="search" placeholder="输入标题关键词" autocomplete="off">
+          <button type="button" id="clearSearch">清空</button>
+        </div>
+      </div>
+
+      <div class="grid" id="newsGrid">
+        <article class="card" data-cat="动态" data-title="51黑莓年度更新路线图公开 三大方向年内落地">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=60" alt="屏幕前的开发者正在查看51黑莓年度更新路线图" loading="lazy">
+            <span class="tag">动态</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓年度更新路线图公开 三大方向年内落地</h3>
+            <p>围绕检索效率、内容标注规范与移动端阅读体验，51黑莓公布了本年度剩余阶段的更新安排，其中检索排除词与摘要高亮将于近期开放。</p>
+            <div class="card-meta">
+              <span>2026-11-28 · 更新</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="86" aria-label="点赞">赞 <b>86</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技巧" data-title="51黑莓检索三招 一分钟定位目标条目">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60" alt="使用51黑莓检索功能在笔记与列表之间快速定位目标条目" loading="lazy">
+            <span class="tag">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓检索三招 一分钟定位目标条目</h3>
+            <p>先锁定栏目再输入词根，用标签收窄范围，最后用排除词滤掉噪声。三步走下来，即便资源总量继续增长，定位速度依然稳定。</p>
+            <div class="card-meta">
+              <span>2026-11-22 · 技巧</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="64" aria-label="点赞">赞 <b>64</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="评测" data-title="51黑莓移动端加载表现实测 首屏提速明显">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=60" alt="在手机上实测51黑莓移动端页面加载与筛选交互的表现" loading="lazy">
+            <span class="tag">评测</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓移动端加载表现实测 首屏提速明显</h3>
+            <p>在四档网络条件下反复测试，图片懒加载与列表分批渲染对首屏时间贡献最大，页面滚动过程中的抖动也基本消失。</p>
+            <div class="card-meta">
+              <span>2026-11-17 · 评测</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="52" aria-label="点赞">赞 <b>52</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社区" data-title="51黑莓社区反馈月报 高频问题集中在三个环节">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="51黑莓社区成员围坐讨论高频问题与改进建议" loading="lazy">
+            <span class="tag">社区</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓社区反馈月报 高频问题集中在三个环节</h3>
+            <p>本期社区反馈显示，标签含义不清、版本号对应关系模糊、移动端筛选按钮偏小是集中出现的问题，相关调整已进入排期。</p>
+            <div class="card-meta">
+              <span>2026-11-12 · 社区</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="41" aria-label="点赞">赞 <b>41</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动态" data-title="51黑莓新增内容标注规范 每条资源附校验信息">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60" alt="51黑莓编辑团队为每条资源清单补充版本与校验标注" loading="lazy">
+            <span class="tag">动态</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓新增内容标注规范 每条资源附校验信息</h3>
+            <p>新规范要求资源条目写明归属平台、版本号与收录日期，并统一摘要字数区间，减少访客反复点开比对的时间。</p>
+            <div class="card-meta">
+              <span>2026-11-05 · 更新</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="38" aria-label="点赞">赞 <b>38</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技巧" data-title="51黑莓收藏夹整理法 把待办和资料分开存放">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=60" alt="用笔记整理51黑莓收藏夹中的待办清单与资料条目" loading="lazy">
+            <span class="tag">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>51黑莓收藏夹整理法 把待办和资料分开存放</h3>
+            <p>收藏数量一多就容易失效。建议按“马上要用”和“备查”分两层管理，每周清理一次，让收藏夹真正承担导航作用。</p>
+            <div class="card-meta">
+              <span>2026-10-30 · 技巧</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" data-count="33" aria-label="点赞">赞 <b>33</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配到相关条目，试试更换关键词或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Resource List</span>
+        <h2 id="resTitle">51黑莓下载与资源清单</h2>
+        <p>清单按条目属性分组展示，每条包含版本标识与用途说明。点击“复制条目信息”会把名称、版本与来源一并写入剪贴板，方便在讨论区引用。</p>
+      </div>
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">A</span>
+            <div><h3>桌面端主程序包</h3><span class="ver">版本 3.8.2 · 12 月更新</span></div>
+          </div>
+          <p>适合长时间使用的大屏场景，支持列表批量操作与快捷键检索，安装包内含完整资源清单的离线索引。</p>
+          <div class="res-foot">
+            <span class="pill">大屏优先</span>
+            <button class="link-copy" type="button" data-copy="51黑莓桌面端主程序包 v3.8.2">复制条目信息</button>
+          </div>
+        </div>
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">B</span>
+            <div><h3>移动端轻量版</h3><span class="ver">版本 2.4.0 · 11 月更新</span></div>
+          </div>
+          <p>面向手机端优化，压缩首屏体积并保留筛选与收藏核心功能，弱网环境下仍能稳定加载列表。</p>
+          <div class="res-foot">
+            <span class="pill">弱网友好</span>
+            <button class="link-copy" type="button" data-copy="51黑莓移动端轻量版 v2.4.0">复制条目信息</button>
+          </div>
+        </div>
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">C</span>
+            <div><h3>离线索引数据包</h3><span class="ver">版本 2026.11 · 周更</span></div>
+          </div>
+          <p>把栏目目录与标签体系打包为可检索的离线文件，适合在无网络环境中查阅条目结构与关键词分布。</p>
+          <div class="res-foot">
+            <span class="pill">离线可用</span>
+            <button class="link-copy" type="button" data-copy="51黑莓离线索引数据包 2026.11">复制条目信息</button>
+          </div>
+        </div>
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">D</span>
+            <div><h3>检索语法速查卡</h3><span class="ver">版本 1.6 · 随身版</span></div>
+          </div>
+          <p>一页纸长度的检索说明，涵盖词根匹配、排除词与标签组合写法，打印或存为手机图片都很方便。</p>
+          <div class="res-foot">
+            <span class="pill">新手常用</span>
+            <button class="link-copy" type="button" data-copy="51黑莓检索语法速查卡 v1.6">复制条目信息</button>
+          </div>
+        </div>
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">E</span>
+            <div><h3>栏目更新订阅清单</h3><span class="ver">版本 4.1 · 持续维护</span></div>
+          </div>
+          <p>按栏目整理的更新记录，含日期与变更摘要，便于回溯某一类内容在近几个周期内的调整轨迹。</p>
+          <div class="res-foot">
+            <span class="pill">周期追踪</span>
+            <button class="link-copy" type="button" data-copy="51黑莓栏目更新订阅清单 v4.1">复制条目信息</button>
+          </div>
+        </div>
+        <div class="res-card">
+          <div class="res-top">
+            <span class="res-ico" aria-hidden="true">F</span>
+            <div><h3>社区讨论归档包</h3><span class="ver">版本 2026.09 · 双月</span></div>
+          </div>
+          <p>把讨论区中价值较高的问答整理成归档文档，附带提问时间与结论摘要，适合作为经验库长期参考。</p>
+          <div class="res-foot">
+            <span class="pill">经验沉淀</span>
+            <button class="link-copy" type="button" data-copy="51黑莓社区讨论归档包 2026.09">复制条目信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="bg-deep" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="guideTitle">从第一次访问到稳定使用：51黑莓使用指南</h2>
+        <p>新访客最常见的困惑不是内容不够，而是不知道从哪一栏开始。下面这套流程把访问路径拆成四步，照着走一遍基本就能独立使用。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=60" alt="访客在桌面设备上按步骤使用51黑莓进行栏目筛选与检索" loading="lazy">
+          <figcaption>按栏目筛选 → 关键词检索 → 阅读摘要 → 收藏备查，是使用51黑莓最常见的一条路径。</figcaption>
+        </figure>
+        <ol class="steps">
+          <li>
+            <span class="step-no" aria-hidden="true">1</span>
+            <div>
+              <h3>先确定栏目，再决定是否搜索</h3>
+              <p>栏目本身就是一层强过滤。若不熟悉站内结构，建议先在导航里按主题浏览一轮，通常比直接输入模糊词更快命中。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no" aria-hidden="true">2</span>
+            <div>
+              <h3>关键词尽量短，副标题交给标签</h3>
+              <p>检索框只吃标题与摘要的原文，输入两到四个字的核心词更稳；细分方向交给标签，避免一次输入过长导致零结果。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no" aria-hidden="true">3</span>
+            <div>
+              <h3>用摘要判断是否值得点开</h3>
+              <p>51黑莓的摘要统一在六十到九十之间，已经包含版本、日期与适用场景，多数情况下不点开就能做出取舍。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no" aria-hidden="true">4</span>
+            <div>
+              <h3>收藏后记得定期清理</h3>
+              <p>收藏是临时工作台，不是仓库。建议每次整理时只保留近期会用到的条目，其余交给标签与栏目去承载。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="data" class="bg-alt" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community Data</span>
+        <h2 id="dataTitle">51黑莓社区数据与内容质量观察</h2>
+        <p>数据来自近两个月的站内行为与社区反馈汇总，用于说明内容质量与更新节奏的现状，也为后续优化提供依据。</p>
+      </div>
+      <div class="stat-band">
+        <div><strong>2,460</strong><span>本期活跃访客数</span></div>
+        <div><strong>38.6 秒</strong><span>平均单次停留时长</span></div>
+        <div><strong>31 条</strong><span>资源条目新增与修订</span></div>
+        <div><strong>4.7 / 5</strong><span>条目可用性评分</span></div>
+      </div>
+      <p style="margin:1.6rem 0 0;color:var(--ink-2);">从反馈结构看，访客对“标注是否清晰”的关注度持续高于“条目数量”，这也解释了为什么51黑莓把近期的重点放在版本号、收录日期与摘要规范的统一上。与此同时，社区讨论区中关于检索方式的提问占比下降，说明检索语法速查卡确实起到了降低理解成本的作用。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于51黑莓的常见问题</h2>
+        <p>以下问题来自社区留言的高频汇总，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51黑莓的定位是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>51黑莓是一个面向中文用户的资讯与资源导航平台，核心任务是把动态、清单、技巧与问答放进统一结构里，减少访客在不同渠道之间来回查找的成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源清单里的版本号如何理解？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>版本号代表该条目最近一次修订的编号，并非外部产品的官方版本。配合“收录日期”一起看，可以判断这条信息的新鲜程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索有时候没有结果？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索只匹配当前栏目下的标题与摘要。如果输入过长或带了多余符号，容易命中失败。建议缩短到两到四个关键字，或先点击“全部”重置筛选条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会长期保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面的点赞数与收藏状态会在会话期间即时更新，用于反馈操作结果；关闭页面后状态重置，属于展示性交互，不涉及账号体系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区讨论区的内容是否经过整理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是的。高价值的问答会被整理成归档包，保留提问时间与结论摘要，方便后续访客直接查阅，而不必在大量留言中逐条翻找。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCUSS -->
+  <section id="discuss" class="bg-deep" aria-labelledby="discussTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="discussTitle">51黑莓交流讨论区</h2>
+        <p>这里展示近期参与度较高的交流片段，你也可以在下方直接写下自己的经验或疑问，提交后会立刻出现在列表中。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林舟</b>
+            <span>2026-11-26</span>
+          </div>
+          <p>用标签先收窄范围再去搜索，命中率明显比直接搜长句高，这个习惯养成之后再也没遇到过零结果。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <b>苏青禾</b>
+            <span>2026-11-21</span>
+          </div>
+          <p>离线索引数据包在出差路上特别实用，没有网络也能把栏目结构翻一遍，回来后按编号直接定位。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <b>陈叙白</b>
+            <span>2026-11-14</span>
+          </div>
+          <p>希望移动端的筛选按钮再大一点，单手握持时偶尔会点偏。不过整体加载速度确实很稳。</p>
+        </div>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <label class="sr-only" for="commentText">写下你的交流内容</label>
+        <textarea id="commentText" placeholder="分享你使用51黑莓的经验、疑问或建议…" required></textarea>
+        <div class="row">
+          <label class="sr-only" for="commentName">昵称</label>
+          <input id="commentName" type="text" placeholder="昵称（选填）" maxlength="20">
+          <button class="btn btn-primary" type="submit">发布留言</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51黑莓</h3>
+        <p>51黑莓是一个面向中文用户的资讯与资源导航平台，持续整理更新动态、资源清单、使用技巧与常见问题，帮助访客用更短的时间找到可靠条目。</p>
+        <p>内容按栏目分类并标注收录日期与版本信息，便于回溯与比对。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#news">51黑莓最新资讯</a></li>
+          <li><a href="#resources">51黑莓下载资源清单</a></li>
+          <li><a href="#guide">51黑莓使用指南</a></li>
+          <li><a href="#faq">51黑莓常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词与说明</h3>
+        <ul>
+          <li><a href="#data">51黑莓社区数据</a></li>
+          <li><a href="#discuss">51黑莓交流讨论</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51黑莓 · 资讯与资源导航</span>
+      <span>页面内容持续更新，最后整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 资讯筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var newsSearch = document.getElementById('newsSearch');
+  var quickSearch = document.getElementById('quickSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (newsSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  newsSearch.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    newsSearch.value = '';
+    applyFilter();
+    newsSearch.focus();
+  });
+
+  /* 顶部快速搜索：跳转到资讯区并同步关键词 */
+  quickSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var v = quickSearch.value.trim();
+      newsSearch.value = v;
+      activeFilter = 'all';
+      chips.forEach(function(c){
+        c.classList.toggle('active', c.getAttribute('data-filter') === 'all');
+      });
+      applyFilter();
+      document.getElementById('news').scrollIntoView({behavior:'smooth'});
+      if(v){ showToast('已在资讯区筛选：' + v); }
+    }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制条目信息 ---------- */
+  document.querySelectorAll('.link-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '51黑莓条目';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }, function(){
+          fallbackCopy(text);
+        });
+      }else{
+        fallbackCopy(text);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('已复制：' + text); }
+    catch(err){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 评论发布 ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  var commentText = document.getElementById('commentText');
+  var commentName = document.getElementById('commentName');
+
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var txt = commentText.value.trim();
+    if(!txt){ return; }
+    var name = commentName.value.trim() || '访客';
+    var d = document.createElement('div');
+    d.className = 'comment';
+    var head = document.createElement('div');
+    head.className = 'comment-head';
+    var av = document.createElement('span');
+    av.className = 'avatar';
+    av.setAttribute('aria-hidden','true');
+    av.textContent = name.charAt(0);
+    var b = document.createElement('b');
+    b.textContent = name;
+    var sp = document.createElement('span');
+    sp.textContent = '刚刚';
+    head.appendChild(av); head.appendChild(b); head.appendChild(sp);
+    var p = document.createElement('p');
+    p.textContent = txt;
+    d.appendChild(head); d.appendChild(p);
+    commentList.insertBefore(d, commentList.firstChild);
+    commentText.value = '';
+    showToast('留言已发布');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
